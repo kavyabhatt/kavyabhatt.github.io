@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Resume</title>
+  <meta name="description" content="Resume / CV of Your Name" />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa5b1; --accent:#6ee7b7; --glass: rgba(255,255,255,0.04);
+      --maxw:900px;
+      color-scheme: dark;
+      color: #e6eef6;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071025 0%, #0b1220 60%);}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px;border-radius:16px;background:linear-gradient(0deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4cc9f0);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:32px;color:#042028}
+    h1{margin:0;font-size:26px}
+    .tagline{color:var(--muted);margin-top:4px}
+    .meta{margin-left:auto;text-align:right}
+    .contact{font-size:14px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 300px;gap:26px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px}
+    section h2{margin:0 0 8px 0;font-size:16px}
+    .summary{color:var(--muted);line-height:1.5}
+    .list{list-style:none;padding:0;margin:0}
+    .item{margin-bottom:12px}
+    .item .title{font-weight:600}
+    .muted{color:var(--muted);font-size:13px}
+    .chip{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);margin:4px 6px 4px 0;font-size:13px}
+    .projects .proj{margin-bottom:10px}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.meta{text-align:left;margin-left:0}}
+
+    @media print{
+      body{background:white;color:black}
+      .wrap{box-shadow:none;border-radius:0}
+      .avatar{background:#ddd;color:#222}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="resume">
+    <header>
+      <div class="avatar">YN</div>
+      <div>
+        <h1>Kavya Bhatt</h1>
+        <div class="tagline">Product Designer • Front‑end Engineer • Open-source contributor</div>
+      </div>
+      <div class="meta">
+        <div class="contact">kavya.bhatt24@sakec.ac.in · +91 9417841940</div>
+        <div class="contact">github.com/kavyabhatt · linkedin.com/in/kavyabhatt</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>Professional Summary</h2>
+          <p class="summary">Energetic and detail-oriented front-end developer with 5+ years building responsive web interfaces, improving UX flows, and shipping accessible designs. Passionate about performance, maintainable code, and mentoring junior engineers.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Experience</h2>
+          <div class="list">
+            <div class="item">
+              <div class="title">Senior Front-end Engineer — Acme Corp</div>
+              <div class="muted">Jul 2021 — Present · Bangalore, India</div>
+              <div class="muted" style="margin-top:6px">Led a team of 4; rebuilt core product UI using React + TypeScript, reduced bundle size by 28%, improved Lighthouse performance from 55 → 92.</div>
+            </div>
+
+            <div class="item">
+              <div class="title">Front-end Engineer — Beta Labs</div>
+              <div class="muted">Jan 2019 — Jun 2021 · Remote</div>
+              <div class="muted" style="margin-top:6px">Built reusable component library and contributed to accessibility improvements across the customer-facing product.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card projects" style="margin-top:16px">
+          <h2>Selected Projects</h2>
+          <div class="proj">
+            <div class="title">Open-source UI Kit</div>
+            <div class="muted">A component kit (React + TypeScript) used by 3 internal products. Published on GitHub with clear docs and storybook.</div>
+          </div>
+          <div class="proj">
+            <div class="title">Performance Audit & Optimizations</div>
+            <div class="muted">Performed performance profiling and implemented code-splitting, lazy loading and critical CSS extraction for a 200k MAU app.</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Education</h2>
+          <div class="item">
+            <div class="title">B.Tech — Computer Science</div>
+            <div class="muted">Indian Institute of Technology, City · 2014 — 2018</div>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <section class="card">
+          <h2>Skills</h2>
+          <div>
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span>
+            <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Accessibility</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Tools</h2>
+          <div class="muted">VS Code · Git · GitHub · Figma · Storybook · Jest</div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Languages</h2>
+          <div class="muted">English (Fluent) · Hindi (Native)</div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Download</h2>
+          <div style="margin-top:8px"><a href="#" onclick="window.print();return false" style="text-decoration:none;color:var(--accent);font-weight:600">Print / Save as PDF</a></div>
+        </section>
+      </aside>
+    </div>
+
+    
+  </div>
+</body>
+</html>
